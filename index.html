@@ -33,6 +33,10 @@
   label { display:block; margin:4px 0; }
   footer { padding:32px 0 48px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); }
   @media (max-width:520px){ h1{font-size:27px;} .cta.secondary{margin:10px 0 0;} }
+  .uses { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:14px 0 0; }
+  .uses div { background:var(--soft); border-radius:12px; padding:14px; font-size:15px; }
+  .uses b { display:block; margin-bottom:4px; }
+  @media (max-width:520px){ .uses{grid-template-columns:1fr;} }
 </style>
 </head>
 <body>
@@ -46,6 +50,18 @@
     <a class="cta" data-track="make_template_hero" href="#get-template">Get the free workflow template</a>
     <a class="cta secondary" href="#how">See how it works</a>
   </header>
+
+  <section class="wrap" id="what-is-make">
+    <h2>What is Make? (No-code visual automation in 30 seconds)</h2>
+    <p>Make is a tool that connects the apps you already use, like Google Forms, Slack, Gmail, Notion and Google Sheets, without writing code.</p>
+    <p>Each app shows up as a circle on a canvas. You drag them in, draw a line between them, and Make runs those steps for you every time the trigger happens, even when you're away from your desk.</p>
+    <div class="uses">
+      <div><b>📝 → 💬 Form inquiries to Slack</b>New contact form response? Your team sees it in Slack right away. This is what the template below sets up.</div>
+      <div><b>🛒 → 📊 Orders and emails to a sheet</b>Pull the details you need from new orders or specific emails and add them to Google Sheets, one row each.</div>
+      <div><b>⏰ → 📧 A morning summary</b>At a set time each day, gather what's in your sheet and send a short summary by email or Slack.</div>
+    </div>
+    <p class="note">People who pick Make over Zapier usually mention two things: you can see the whole flow at a glance, which makes it easier to spot where something broke, and you can start on the free plan.</p>
+  </section>
 
   <section class="wrap" id="how">
     <h2>How it works</h2>
