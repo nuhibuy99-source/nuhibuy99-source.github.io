@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop forwarding new client inquiries by hand</title>
+<meta name="description" content="A free, 10-minute workflow that sends every new Google Form inquiry to Slack automatically. Built with Make.">
+<style>
+  :root { --fg:#16181d; --muted:#5d6370; --line:#e4e6eb; --accent:#6d28d9; --bg:#ffffff; --soft:#f6f5fb; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--fg); background:var(--bg); line-height:1.55; }
+  .wrap { max-width:760px; margin:0 auto; padding:0 18px; }
+  .disclosure { background:#fff7e0; border-bottom:1px solid #f0dd9a; font-size:13px; padding:8px 0; }
+  header { padding:48px 0 24px; }
+  h1 { font-size:34px; line-height:1.2; margin:0 0 12px; }
+  .sub { font-size:18px; color:var(--muted); margin:0 0 24px; }
+  .cta { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:13px 20px; border-radius:10px; font-weight:600; }
+  .cta.secondary { background:#fff; color:var(--accent); border:1px solid var(--accent); margin-left:8px; }
+  section { padding:28px 0; border-top:1px solid var(--line); }
+  h2 { font-size:22px; margin:0 0 12px; }
+  .steps { counter-reset:s; list-style:none; padding:0; margin:0; }
+  .steps li { counter-increment:s; padding:10px 0 10px 44px; position:relative; }
+  .steps li::before { content:counter(s); position:absolute; left:0; top:8px; width:30px; height:30px; border-radius:50%; background:var(--soft); color:var(--accent); font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .demo { background:var(--soft); border-radius:12px; padding:16px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size:14px; }
+  .demo .row { display:flex; gap:10px; align-items:center; margin:6px 0; }
+  .demo .arrow { color:var(--accent); font-weight:700; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { border-bottom:1px solid var(--line); padding:10px 8px; text-align:left; vertical-align:top; }
+  th { background:var(--soft); }
+  .note { font-size:13px; color:var(--muted); }
+  fieldset { border:1px solid var(--line); border-radius:10px; padding:12px 14px; margin:0 0 10px; }
+  legend { font-weight:600; padding:0 6px; }
+  label { display:block; margin:4px 0; }
+  footer { padding:32px 0 48px; font-size:13px; color:var(--muted); border-top:1px solid var(--line); }
+  @media (max-width:520px){ h1{font-size:27px;} .cta.secondary{margin:10px 0 0;} }
+</style>
+</head>
+<body>
+  <div class="disclosure"><div class="wrap">
+    Disclosure: some links on this page are affiliate links. If you sign up for a paid plan through them, I may earn a commission at no extra cost to you.
+  </div></div>
+
+  <header class="wrap">
+    <h1>Stop forwarding new client inquiries by hand.</h1>
+    <p class="sub">Every time someone fills out your contact form, a message lands in your team's Slack channel within seconds. No copy-paste, no missed leads. Free to set up in about 10 minutes.</p>
+    <a class="cta" data-track="make_template_hero" href="#get-template">Get the free workflow template</a>
+    <a class="cta secondary" href="#how">See how it works</a>
+  </header>
+
+  <section class="wrap" id="how">
+    <h2>How it works</h2>
+    <div class="demo" aria-label="Workflow diagram">
+      <div class="row">📝 <b>Google Form</b> — new inquiry submitted</div>
+      <div class="row"><span class="arrow">↓</span> Make watches the form for new responses</div>
+      <div class="row">💬 <b>Slack</b> — "New inquiry from Jane (Acme Co): needs a quote by Friday"</div>
+    </div>
+    <ol class="steps">
+      <li>Open the free Make template <i>Send Slack messages for new Google Forms responses</i>.</li>
+      <li>Connect your Google account and pick the form your clients use.</li>
+      <li>Connect Slack and choose the channel your team watches.</li>
+      <li>Pick which answers show up in the message (name, company, what they need).</li>
+      <li>Turn the scenario on and send yourself a test inquiry.</li>
+    </ol>
+    <p class="note">Your responses still go to Google Sheets the way they do now. Make only adds the Slack alert.</p>
+  </section>
+
+  <section class="wrap" id="compare">
+    <h2>Make, Zapier or n8n for this job?</h2>
+    <table>
+      <tr><th></th><th>Make</th><th>Zapier</th><th>n8n</th></tr>
+      <tr><td>Best for</td><td>Small teams who want a visual builder and room to grow into multi-step workflows</td><td>Teams who want the simplest possible two-step setup</td><td>Technical teams who want full control or self-hosting</td></tr>
+      <tr><td>Ready-made Google Forms → Slack template</td><td>Yes (official template)</td><td>Yes</td><td>Build it yourself or use a community workflow</td></tr>
+      <tr><td>Learning curve</td><td>Low to medium</td><td>Low</td><td>Medium to high</td></tr>
+      <tr><td>Free plan</td><td>Yes</td><td>Yes</td><td>Self-hosted is free; cloud is paid</td></tr>
+    </table>
+    <p class="note">Plans and limits change often. Check each tool's current pricing page before you pick. Checked: December 2026.</p>
+  </section>
+
+  <section class="wrap" id="get-template">
+    <h2>Get the free workflow template</h2>
+    <p>The template is free. You only need a paid Make plan if your form gets a lot of traffic or you want alerts to run more often.</p>
+    <p><a class="cta" data-track="make_template_main" rel="sponsored noopener" target="_blank" href="https://www.make.com/en/register?pc=nuhybuy">Create a free Make account</a></p>
+    <p class="note">Then open the template: <a data-track="make_template_page" target="_blank" rel="noopener" href="https://www.make.com/templates/1721-send-slack-messages-for-new-google-forms-responses">Send Slack messages for new Google Forms responses</a>.</p>
+
+    <form id="mini" onsubmit="return false" aria-label="Optional quick questions">
+      <p class="note">Optional, 3 quick questions so I know what to build next. Nothing here is required to get the template, and no contact details are collected.</p>
+      <fieldset><legend>Where do inquiries come from today?</legend>
+        <label><input type="checkbox" name="src" value="form"> Website form</label>
+        <label><input type="checkbox" name="src" value="email"> Email</label>
+        <label><input type="checkbox" name="src" value="dm"> Social DMs</label>
+      </fieldset>
+      <fieldset><legend>How fast should your team see a new inquiry?</legend>
+        <label><input type="radio" name="speed" value="instant"> Within a minute</label>
+        <label><input type="radio" name="speed" value="hour"> Within an hour</label>
+        <label><input type="radio" name="speed" value="day"> Same day is fine</label>
+      </fieldset>
+      <fieldset><legend>Inquiries per week</legend>
+        <label><input type="radio" name="vol" value="lt10"> Under 10</label>
+        <label><input type="radio" name="vol" value="10-50"> 10–50</label>
+        <label><input type="radio" name="vol" value="gt50"> 50+</label>
+      </fieldset>
+      <p id="mini-thanks" class="note" hidden>Thanks! That helps.</p>
+    </form>
+  </section>
+
+  <footer class="wrap">
+    Made by an independent creator. Not affiliated with or endorsed by Make, Zapier, n8n, Google or Slack. Product names are trademarks of their owners.
+  </footer>
+
+<script>
+// ---- config: 누히원이 배포 시 채움 ----
+const CONFIG = {
+  // Apps Script 웹앱 URL. 비워 두면 아무것도 전송하지 않음.
+  ENDPOINT: "",
+};
+// --------------------------------------
+
+const utm = Object.fromEntries(new URLSearchParams(location.search));
+
+function send(type, data) {
+  if (!CONFIG.ENDPOINT) return;
+  const body = JSON.stringify({ type, page: location.pathname, utm, ts: new Date().toISOString(), ...data });
+  // text/plain으로 보내 CORS preflight를 피함 (Apps Script doPost에서 JSON.parse)
+  navigator.sendBeacon
+    ? navigator.sendBeacon(CONFIG.ENDPOINT, new Blob([body], { type: "text/plain" }))
+    : fetch(CONFIG.ENDPOINT, { method: "POST", body, mode: "no-cors" });
+}
+
+// 제휴 링크 클릭 기록 + UTM을 sub-id로 넘길 자리
+document.querySelectorAll("[data-track]").forEach(a => {
+  a.addEventListener("click", () => send("click", { slug: a.dataset.track, href: a.getAttribute("href") }));
+});
+
+// 선택 설문: 아무 항목이나 바뀌면 기록 (개인정보 없음)
+const mini = document.getElementById("mini");
+mini.addEventListener("change", () => {
+  const fd = new FormData(mini);
+  send("mini_survey", { src: fd.getAll("src"), speed: fd.get("speed"), vol: fd.get("vol") });
+  document.getElementById("mini-thanks").hidden = false;
+});
+</script>
+</body>
+</html>
